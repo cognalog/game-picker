@@ -1,0 +1,4 @@
+.env
+games.db
+node_modules/
+dist/
